@@ -1,12 +1,20 @@
+import os
+import sys
+
 import pygame
 
-from game.background import Background
-from game.gifts import Gift
-from game.grinch import Grinch
-from game.hud import HUD
-from game.mainmenu import MainMenu
-from game.player import Player
-from game.powerup import PowerUp
+if __package__ in (None, ""):
+    project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+    if project_root not in sys.path:
+        sys.path.insert(0, project_root)
+
+from root.game.background import Background
+from root.game.gifts import Gift
+from root.game.grinch import Grinch
+from root.game.hud import HUD
+from root.game.mainmenu import MainMenu
+from root.game.player import Player
+from root.game.powerup import PowerUp
 
 pygame.init()
 
