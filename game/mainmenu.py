@@ -1,5 +1,6 @@
 import pygame as pg
 
+
 class MainMenu:
     def __init__(self, screen):
         self.screen = screen
@@ -24,5 +25,4 @@ class MainMenu:
             keys = pg.key.get_pressed()
             if keys[pg.K_RETURN]:
                 self.running = False
-                import main
                 return

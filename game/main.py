@@ -1,12 +1,12 @@
 import pygame
 
-from background import Background
-from gifts import Gift
-from grinch import Grinch
-from hud import HUD
-from player import Player
-from mainmenu import MainMenu
-from powerup import PowerUp
+from game.background import Background
+from game.gifts import Gift
+from game.grinch import Grinch
+from game.hud import HUD
+from game.mainmenu import MainMenu
+from game.player import Player
+from game.powerup import PowerUp
 
 pygame.init()
 
